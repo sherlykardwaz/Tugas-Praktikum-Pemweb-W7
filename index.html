@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservasi Serenity by Resha </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1> Serenity by Resha </h1>
+        <nav>
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reservasi">Reservasi</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Konten Utama -->
+    <main>
+        <!-- Beranda -->
+        <section id="beranda" class="hero">
+            <h2>Selamat Datang di Serenity by Resha</h2>
+            <p>Tempat terbaik untuk menikmati kopi dengan ketenangan dan kehangatan, cocok untuk kafe cozy.</p>
+        </section>
+
+        <!-- Menu -->
+<section id="menu" class="card">
+    <h2>Bestseller!</h2>
+    <div class="grid-menu">
+        <div class="menu-card">
+            <img src="espresso.png" alt="Espresso">
+            <h3>Espresso</h3>
+            <p>Rasa kopi murni yang kuat dan khas untuk penyemangat hari.</p>
+            <button class="btn-pesan"> Pesan Sekarang</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="macha.png" alt="Matcha Latte">
+            <h3>Matcha Latte</h3>
+            <p>Perpaduan lembut matcha Jepang dan susu creamy yang menenangkan.</p>
+            <button class="btn-pesan"> Pesan Sekarang</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="croisant.png" alt="Croissant">
+            <h3>Butter Croissant</h3>
+            <p>Roti renyah dengan aroma mentega khas yang nikmat setiap gigitan.</p>
+            <button class="btn-pesan"> Pesan Sekarang</button>
+        </div>
+    </div>
+</section>
+
+
+        <!-- Reservasi -->
+        <section id="reservasi" class="card">
+            <h2>Reservasi</h2>
+            <form id="formReservasi">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" placeholder="Masukkan nama Anda">
+
+                <label for="tanggal">Tanggal Reservasi:</label>
+                <input type="date" id="tanggal">
+
+                <label for="waktu">Waktu:</label>
+                <input type="time" id="waktu">
+
+                <label for="jumlah">Jumlah Orang:</label>
+                <input type="number" id="jumlah" min="1" max="10" placeholder="1-10">
+
+                <button type="button" id="btnReservasi">Kirim Reservasi</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Serenity by Resha </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
